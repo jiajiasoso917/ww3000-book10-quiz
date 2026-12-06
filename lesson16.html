@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 16 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 16 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L16 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L16";
+const LESSON_NUM = 16;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Laura has an aura of serenity, no matter what the circumstance.", "o": ["manner", "mood", "expression", "atmosphere"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The professor designed the class website, but it was up to her factotum to make it a reality.", "o": ["students", "assistant", "parents", "administration"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The grandiose manor ballroom dwarfed the small group of sightseers.", "o": ["huge", "gaudy", "ornate", "cozy"], "a": 0}, {"q": "Find a SYNONYM for each bold word. His outspoken, outdated intransigence on the issue of women's professional equality made Ross an easy target for his sister's scorn.", "o": ["rants", "stubbornness", "jokes", "chauvinism"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Knowing when to ignore picayune details is what separates the good reporters from the great ones.", "o": ["small", "boring", "sordid", "insignificant"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The tourists were bemused by the early-morning flurry of activity at the bed and breakfast, which was also a working farm.", "o": ["soothed", "bewildered", "awakened", "confused"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Without looking behind her, Kendra was cognizant that someone had just entered the room.", "o": ["suspicious", "afraid", "mindful", "unaware"], "a": 3}, {"q": "Find an ANTONYM for each bold word. In the event that a child consumes a poisonous substance, you should always call the poison control center before you induce vomiting in the child.", "o": ["trigger", "start", "stop", "interfere"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The administration remained intransigent on the issue of allowing students to leave campus during their lunch hour.", "o": ["closed-minded", "flexible", "uncompromising", "supportive"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Jeri arranged flowers into bouquets with such panache that onlookers were fooled into thinking it was easy.", "o": ["flair", "care", "awkwardness", "dash"], "a": 2}, {"q": "What does a conundrum sometimes involve?", "o": ["a sight gag", "an insult", "a play on words", "a practical joke"], "a": 2}, {"q": "A grandiose claim is least likely to be which of the following?", "o": ["pretentious", "exaggerated", "absurd", "modest"], "a": 3}, {"q": "A promontory is a good place for what?", "o": ["a library", "a mailbox", "a runway", "a lighthouse"], "a": 3}, {"q": "What effect is a banal book most likely to have on its reader?", "o": ["boredom", "delight", "suspense", "disgust"], "a": 0}, {"q": "Which of the following best describes an evanescent event?", "o": ["temporary", "endless", "surreal", "awe-inspiring"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

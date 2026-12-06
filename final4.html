@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Final Test 4 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Final Test 4 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F4 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>The American &ldquo;French&rdquo; Chef</h2>
+    <p>Julia Child is <b>singular</b> among American chefs. She was one of the first TV chefs, and the first to deliver <b>gourmet</b> cuisine from its lofty perch into the hands of the modern home cook. From the seeds she planted grew a new way of thinking about food, a new style of cookbook, and a new kind of celebrity for chefs.</p>
+    <p>After graduating from college, living in New York in the 1930s, she couldn&rsquo;t even cook yet. She wanted a career as a writer, though decades would pass before she published her first book. She went to work writing advertising and publicity copy for a furniture maker. At the start of World War II, she went to Washington, D.C., to work for the Office of Strategic Services and was transferred to Ceylon (now Sri Lanka). There, she met her future husband, Paul Child. Because Julia had a natural love of fine food, but not the natural ability to prepare it, she said he married her not for her ability in the kitchen, but in spite of it. A new wife at the age of 34, she decided to learn to cook. Paul&rsquo;s job took them to Paris, where Julia&rsquo;s culinary <b>odyssey</b> truly began. She became <b>infatuated</b> with French food and studied at the world-renowned Cordon Bleu cooking school. She then began teaching in her home and working on her first cookbook, Mastering the Art of French Cooking, which she wrote with two other cooks. It was published ten years later, when she was 50 years old. After receiving rave reviews on her cookbook and a few television appearances, Julia was offered her own television show&mdash;the first-ever cooking show&mdash;called The French Chef.</p>
+    <p>Her timing was right. After World War II many people in the U.S. had the leisure to take time to cook again, and some were later inspired by the young, charming first lady serving French cuisine at the White House. Julia&rsquo;s <b>charisma</b> and humor made the subject of French cooking accessible to everyone. She made mistakes and laughed at herself, and in doing so, she took the pressure off home cooks who were intimidated by complicated French techniques and rules. Teaching with explanation and example, she demystified the <b>rudiments</b> of the cuisine, such as sauces, and <b>induced</b> her followers to attempt more elaborate dishes. Whether inspiring them to <b>concoct</b> a bouillabaisse or a vinaigrette, Julia gave them the courage to begin. She was as <b>ebullient</b> as she was expert, and her fans tuned in every week with <b>rapt</b> attention.</p>
+    <p>Julia Child started a new career at an age when her peers were more likely looking toward retirement. She was a rare female presence in the male <b>bastion</b> that was the culinary industry. Her <b>entrepreneurial</b> instincts helped her stay fresh and relevant over four decades, through nine cookbooks, and with the always-evolving TV shows. She changed the way Americans cook and the way they eat. Her contributions are so influential that she was granted an honorary degree from Harvard University, and her kitchen has been displayed at the Smithsonian&rsquo;s National Museum of American History.</p>
+    <p>Julia Child died in 2004, but her influence is felt every day on dinner plates on dinner tables around the country.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F4";
+const LESSON_NUM = 114;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 4";
+const QUESTIONS = [{"q": "As used in the first paragraph, something that is <b>singular</b> is least likely to be", "o": ["outstanding.", "exceptional.", "common.", "extraordinary."], "a": 2}, {"q": "Where are you most likely to find <b>gourmet</b> food?", "o": ["a deli", "a school cafeteria", "a picnic", "a restaurant"], "a": 3}, {"q": "As used in the fourth paragraph, a <b>bastion</b> is most likely to be", "o": ["a club.", "a stronghold.", "an association.", "a tradition."], "a": 1}, {"q": "Which of the following is most closely related to <b>ebullient</b>, as used in the third paragraph?", "o": ["helpful", "beautiful", "smart", "enthusiastic"], "a": 3}, {"q": "An ANTONYM for <b>concoct</b> is", "o": ["destroy.", "prepare.", "create.", "invent."], "a": 0}, {"q": "Which of the following is most closely related to <b>rapt</b>, as used in the third paragraph?", "o": ["engrossed", "curious", "distracted", "confused"], "a": 0}, {"q": "As used in paragraph two, <b>odyssey</b> means", "o": ["a long journey.", "a fast ride.", "a short trip.", "an intellectual quest."], "a": 3}, {"q": "Which profession is most likely to be considered <b>entrepreneurial</b>?", "o": ["store owner", "teacher", "football player", "doctor"], "a": 0}, {"q": "Which of the following is not related to <b>infatuated</b>?", "o": ["love", "desire", "excess", "awareness"], "a": 3}, {"q": "Which of the following is least related to <b>charisma</b>?", "o": ["charm", "personality", "perfection", "appeal"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

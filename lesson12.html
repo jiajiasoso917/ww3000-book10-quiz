@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 12 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 12 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L12 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L12";
+const LESSON_NUM = 12;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Frances found catharsis from her stressful job by attending kickboxing classes every other day.", "o": ["relief", "strength", "unrest", "upheaval"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The district attorney set out to prove that the street vendor was actually a cohort of the convicted drug dealer.", "o": ["acquaintance", "relative", "friend", "accomplice"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Iago made diabolical plans to ruin Othello's life.", "o": ["complicated", "outrageous", "evil", "laughable"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Hecklers who gibed at the sharp-tongued comedian soon wished they hadn't.", "o": ["taunted", "applauded", "distracted", "interrupted"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Our global odyssey included stops on six continents.", "o": ["visits", "ordeal", "vacation", "journey"], "a": 3}, {"q": "Find an ANTONYM for each bold word. \"Waste not; want not\" is the aphorism of the conservationist.", "o": ["motto", "adage", "fallacy", "saying"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The bartender was found to be culpable in the crash, since he had served alcohol to the driver.", "o": ["blameless", "responsible", "guilty", "victimized"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The water-rationing law necessitates a strict lawn-watering schedule.", "o": ["demands", "forbids", "requires", "describes"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The entire senior class became partisans for the cause of voter registration.", "o": ["advocates", "opponents", "proselytizers", "witnesses"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Scurrilous stories about Catherine the Great are still repeated centuries after her death.", "o": ["insulting", "complimentary", "exaggerated", "fantastic"], "a": 1}, {"q": "A cathartic experience is least likely to be described as", "o": ["cleansing.", "renewing.", "burdensome.", "demanding."], "a": 2}, {"q": "Culpability is least related to which of the following?", "o": ["blame", "innocence", "fault", "responsibility"], "a": 1}, {"q": "What is a band of partisans most likely to oppose?", "o": ["an uprising", "a rebellion", "an occupation", "a free election"], "a": 2}, {"q": "Posterity most often refers to a person's", "o": ["ancestors.", "peers.", "descendants.", "enemies."], "a": 2}, {"q": "An enormity is least likely to be which of the following?", "o": ["small", "boring", "enormous", "immoderate"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

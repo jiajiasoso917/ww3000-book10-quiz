@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 5 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 5 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L5 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L5";
+const LESSON_NUM = 5;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The acrimonious tone in the courtroom suggested that the lawsuit was about much more than just the price of a fence.", "o": ["bitter", "understanding", "forgiving", "calm"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Hannah's ambivalence about the book made her put it down for weeks at a time, yet never abandon it.", "o": ["uncertainty", "feelings", "thoughts", "nostalgia"], "a": 0}, {"q": "Find a SYNONYM for each bold word. There was a cessation of outdoor practice during the heat wave.", "o": ["rescheduling", "continuation", "stoppage", "relaxation"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The inexorable growth of kudzu has enabled the vine to grow rampant throughout the southeastern U.S., often covering cars, billboards, and even houses in its path.", "o": ["beautiful", "unwelcome", "remarkable", "relentless"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Monique's infatuation with Thai cooking lasted only until she discovered Brazilian food.", "o": ["obsession", "experimentation", "skill", "future"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Javin's affinity for soccer started when he attended his cousin's matches as a little boy.", "o": ["attraction", "talent", "longing", "repulsion"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The dentist's cheery personality engendered calm in her patients.", "o": ["destroyed", "produced", "exaggerated", "repressed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Marina should have known that the loud music would exacerbate her headache.", "o": ["worsen", "improve", "extend", "mask"], "a": 1}, {"q": "Find an ANTONYM for each bold word. For days after running the marathon, Scott's appetite was insatiable.", "o": ["strong", "suppressed", "increased", "greedy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Airline passengers can be searched for illicit materials.", "o": ["approved", "expensive", "dangerous", "improper"], "a": 0}, {"q": "Which of the following best describes ambivalent feelings?", "o": ["mixed", "favorable", "timid", "hostile"], "a": 0}, {"q": "Which of the following is least related to someone who is infatuated with a movie star?", "o": ["excessive", "foolish", "craving", "moderate"], "a": 3}, {"q": "Which of the following is most likely to be described as poignant?", "o": ["a comedy", "a thriller", "a tragedy", "a mystery"], "a": 2}, {"q": "Which of the following best describes something that is indigenous?", "o": ["primitive", "native", "transplanted", "beloved"], "a": 1}, {"q": "Proselytizing can best be described as an attempt to do what to another person?", "o": ["convert", "compliment", "subdue", "rob"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

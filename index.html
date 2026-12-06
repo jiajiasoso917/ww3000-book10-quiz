@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 1 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 1 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L1 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L1";
+const LESSON_NUM = 1;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Ella took care to sand the wood until no asperity remained.", "o": ["color", "smoothness", "roughness", "harshness"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The military features a hierarchy with a clearly defined chain of command.", "o": ["dictatorship", "anarchy", "reward", "order"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Donna collected travel brochures that imbued her with curiosity about distant places and people.", "o": ["filled", "attacked", "teased", "distracted"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Alec wanted all the hikers on his expedition to know the rudiments of first aid.", "o": ["rules", "history", "basics", "details"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The thief undermined the investigation with a flood of irrelevant tips to the hotline.", "o": ["publicized", "harmed", "aided", "distracted"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Autumn brought the end of the drought that had been the bane of the gardener's summer.", "o": ["blessing", "hobby", "irritation", "highlight"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The puppy delighted in instigating fights among the older dogs.", "o": ["escaping", "provoking", "calming", "watching"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Knowing they shared a penchant for opera, Briana seated David and Michelle next to each other at the dinner party.", "o": ["talent", "distaste", "attraction", "appreciation"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The rudiments of the author's new novel came from a news story about a failed bank robbery.", "o": ["foundation", "climax", "characters", "details"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Campaign headquarters fell silent as the volunteers received the doleful news about the election results.", "o": ["sad", "happy", "surprising", "anticipated"], "a": 1}, {"q": "Something that is baneful is most likely to cause", "o": ["growth.", "anger.", "harm.", "luck."], "a": 2}, {"q": "Someone described as a buffoon is least likely to be considered", "o": ["serious.", "funny.", "clownish.", "foolish."], "a": 0}, {"q": "On what types of things do extroverts tend to focus their attention?", "o": ["private things", "silly things", "serious things", "public things"], "a": 3}, {"q": "Which of the following people is most likely to have a repertoire?", "o": ["a merchant", "a mail carrier", "a musician", "a doctor"], "a": 2}, {"q": "Which of the following is least likely to be considered garish?", "o": ["a white shirt", "a gold suit", "a purple wig", "a sequined dress"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

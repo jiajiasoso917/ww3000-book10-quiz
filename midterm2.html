@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Midterm Test 2 (Lessons 1&ndash;10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Midterm Test 2 (Lessons 1&ndash;10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M2 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Spiders: Spin Control</h2>
+    <p>There are some 40,000 species of spiders&mdash;the eight-legged arthropods of the order Araneae, class Arachnida. They are named for the Greek myth of the maiden Arachne who challenged the goddess Athena to a spinning contest. The goddess turned her into a spider for her arrogance, dooming her to an eternity spinning. Spiders are not insects, and they are only distantly related to the six-legged creatures. Their closer relatives include scorpions, mites, and even king crabs. Their fossilized remains have been found dating from the Devonian period, 400 million years ago. Most live about a year, but the tarantula can live up to 30 years.</p>
+    <p>Fear of spiders is as common a phobia as fear of heights, public speaking, and flying. The spider is a <b>maligned</b> creature, but most of its bad reputation is undeserved. They serve the extremely useful function of nature&rsquo;s insect control, consuming up to half of all the remains of dead insects. Without them we would be overrun by bugs, which would be busily consuming our plant foods.</p>
+    <p>Aside from their skill as pest controllers, spiders deserve our admiration for their hardiness and industriousness. They live in every climate on the planet, from temperate zones to the most <b>onerous</b> conditions: from polar ice to the hottest jungle, and even underwater. The Eurasian water spider carries bubbles of air down to its home under the water&rsquo;s surface.</p>
+    <p>The spider is also one of only a few animals <b>endowed</b> with the remarkable ability to make silk, and the only one to do it for so many purposes. It <b>secretes</b> the strong, elastic substance and passes it through fingerlike spinning organs called spinnerets. The most obvious use for the silk is for weaving its <b>gossamer</b> web. Some silk is sticky, used for catching prey, and some is not, used for making egg sacs. The silk is also used to create a sort of bungee cord that protects them from falls, and to create the illusion of largeness as protection from predators, as they sit in the middle of their webs. Orb weavers, the spiders that build the typical circular web, are <b>assiduous</b> spinners, each one building its web every day, then tearing it down and consuming it to recycle it. They are ready to prepare another one in about an hour, and they spin the new one in about an hour.</p>
+    <p>Mating is a dicey business for spiders. Males tend to be about twenty percent smaller than females; the females are not particularly sentimental, and they do not hesitate to eat a fellow spider, particularly if it is smaller. In fairness, though, females often die from the effort of laying their hundreds of eggs and wrapping them in the silken sac. Eating is also a challenge for spiders. They use digestive enzymes to <b>liquidate</b> the soft tissue of their prey since their tiny mouths are not adequate for chewing, and then they suck the juices of the creature. In general, they are carnivores and eat mainly insects, though some even eat small snakes, birds, and mammals. A few, like the daddy longlegs, are <b>omnivorous</b>, and eat decaying plant material as well.</p>
+    <p>People&rsquo;s <b>rancor</b> for spiders comes from the arachnid&rsquo;s reputation as a poisonous monster. The <b>stereotype</b> is unfair, and even the dreaded tarantula lacks the poison to kill a healthy adult. Though all are venomous, very few can cause <b>infirmity</b> in humans. Still, it is wise to be <b>chary</b> when approaching one, in case you have found a black widow or a brown recluse.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M2";
+const LESSON_NUM = 102;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Midterm Test 2";
+const QUESTIONS = [{"q": "An ANTONYM for <b>maligned</b>, as used in the second paragraph, is", "o": ["criticized.", "honored.", "abused.", "peculiar."], "a": 1}, {"q": "As used in paragraph three, <b>onerous</b> means", "o": ["varied.", "heavy.", "mild.", "oppressive."], "a": 3}, {"q": "As used in the fourth paragraph, <b>endowed</b> most closely means", "o": ["gifted.", "generous.", "cursed.", "talented."], "a": 0}, {"q": "Which of the following is most likely to be considered <b>gossamer</b>, as used in paragraph four?", "o": ["denim", "sandpaper", "wood", "gauze"], "a": 3}, {"q": "As used in the fourth paragraph, which of the following is a SYNONYM for <b>secrete</b>?", "o": ["ooze", "squirt", "produce", "spit"], "a": 2}, {"q": "Someone who is <b>chary</b> would be considered", "o": ["cautious.", "intelligent.", "quick.", "sly."], "a": 0}, {"q": "As used in paragraph six, <b>rancor</b> most closely means", "o": ["disgust.", "hatred.", "fascination.", "dislike."], "a": 1}, {"q": "As used in paragraph five, <b>liquidate</b> means", "o": ["freeze.", "evaporate.", "shrink.", "destroy."], "a": 3}, {"q": "As used in the fourth paragraph, all of the following are SYNONYMS for <b>assiduous</b> EXCEPT", "o": ["diligent.", "tireless.", "persistent.", "talented."], "a": 3}, {"q": "Which of the following are usually considered <b>omnivorous</b>, as used in the fifth paragraph?", "o": ["humans", "rabbits", "sharks", "vegetarians"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

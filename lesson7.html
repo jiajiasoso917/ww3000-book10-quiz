@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 7 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 7 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L7 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L7";
+const LESSON_NUM = 7;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The volcano's rumbling caused an exodus from the island of Montserrat.", "o": ["departure", "alarm", "gift", "visit"], "a": 0}, {"q": "Find a SYNONYM for each bold word. We interred the time capsule behind the school for future generations to find.", "o": ["hid", "stored", "buried", "threw"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Don's arm was lacerated from slipping in the gravel driveway.", "o": ["broken", "sprained", "bruised", "cut"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Everyone present got goose bumps from Tyler's rendition of \"Danny Boy.\"", "o": ["performance", "description", "portrait", "illustration"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Andrea was afraid she would be stereotyped as bookish and boring just because she worked in a library.", "o": ["celebrated", "pigeonholed", "disliked", "shunned"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Capt. Hernandez castigated the sailors for not being back aboard the ship by curfew.", "o": ["ignored", "criticized", "punished", "praised"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Lance is an omnivorous collector of World's Fair memorabilia.", "o": ["selective", "hungry", "eager", "professional"], "a": 0}, {"q": "Find an ANTONYM for each bold word. A resurgence of fads from the past has brought fondue parties back into fashion.", "o": ["revival", "disappearance", "memory", "description"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Donna wanted her little brother to behave in a subservient manner around her friends.", "o": ["assertive", "obedient", "kindly", "timid"], "a": 0}, {"q": "Find an ANTONYM for each bold word. We should thank Mr. Matsuno for making this weekend retreat possible through his largesse.", "o": ["generosity", "stinginess", "connections", "organization"], "a": 1}, {"q": "Which of the following is most related to colloquial?", "o": ["informal", "archaic", "intellectual", "proper"], "a": 0}, {"q": "Which of the following is a reason for an obituary?", "o": ["a wedding", "a birth", "a death", "a promotion"], "a": 2}, {"q": "Which of the following best describes the two kinds of things someone who is omnivorous will eat?", "o": ["animals and vegetables", "eggs and bacon", "nuts and berries", "fish and fowl"], "a": 0}, {"q": "Which of the following is least related to a stereotype?", "o": ["characterization", "generalization", "individuality", "judgments"], "a": 2}, {"q": "Where are you most likely to find an epitaph?", "o": ["in a newspaper", "in a graveyard", "at a boutique", "in a museum"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

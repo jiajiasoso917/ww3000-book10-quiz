@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 2 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 2 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L2 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L2";
+const LESSON_NUM = 2;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The grant committee has to adjudicate the merits of hundreds of requests for funding.", "o": ["debate", "judge", "weigh", "deny"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The principal lent his countenance to the students' adopt-a-pet drive.", "o": ["car", "time", "support", "office"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Women used to gird their figures in corsets designed to emphasize their waists.", "o": ["relax", "exhibit", "cover", "bind"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Katie's illusory smile convinced the audience that she actually enjoyed performing.", "o": ["deceiving", "bright", "genuine", "slight"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Winning the Nobel Prize will make a luminary out of a humble scientist.", "o": ["expert", "celebrity", "egomaniac", "orator"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Jacob knew that his grades this semester would disgruntle his father.", "o": ["offend", "dismay", "please", "deceive"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Since he ordered the gift just days before Jeanne's birthday, Martin hoped that the delivery would be expeditious.", "o": ["wise", "slow", "timely", "speedy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. It seems gratuitous to pour gravy on the hungry dog's food.", "o": ["mean", "necessary", "indulgent", "smart"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The clown mesmerized the children by making balloon animals for them.", "o": ["bored", "amused", "fascinated", "scared"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Reports that schools would be closed because of the storm turned out to be spurious.", "o": ["rumors", "lies", "exaggerated", "true"], "a": 3}, {"q": "If the centennial edition of a book has just been printed, when was the book first published?", "o": ["one year ago", "ten years ago", "one hundred years ago", "one hundred fifty years ago"], "a": 2}, {"q": "Countenance refers to which part of the body?", "o": ["the face", "the heart", "the spine", "the feet"], "a": 0}, {"q": "Someone who is implacable can not be", "o": ["bribed.", "tolerated.", "convinced.", "soothed."], "a": 3}, {"q": "A manifesto is least likely to express", "o": ["intentions.", "motives.", "views.", "fears."], "a": 3}, {"q": "One would be most likely to gird oneself when expecting", "o": ["a telephone call.", "an assault.", "good news.", "a new puppy."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

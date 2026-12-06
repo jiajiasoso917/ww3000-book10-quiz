@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Midterm Test 1 (Lessons 1&ndash;10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Midterm Test 1 (Lessons 1&ndash;10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Science Fiction or Science Future?</h2>
+    <p>At the turn of the 20th century, Jules Verne was one of the most widely read novelists in the world. Born in France in 1828, he was a <b>visionary</b> writer whose fiction described so many modern inventions and occurrences years before they became reality that the <b>annals</b> of history record him as the father of science fiction.</p>
+    <p>His father was a prosperous lawyer and wanted Verne to follow in his footsteps. Verne went to Paris to study law, but he really only wanted to write. His father stopped his allowance when he learned that his son was writing more than studying. Verne spent more and more time in libraries, where it was warm, but also where he could be surrounded by books. He spent his days studying the journals of modern science.</p>
+    <p>In 1862 he met the publisher Pierre Jules Hetzel, who the next year published Verne&rsquo;s Five Weeks in a Balloon. It was a bestseller and it made its author very rich. He made an agreement with his publisher to write two books per year for the rest of his life for the salary of $4,000 annually. He more than held up his end of the bargain, and over the next forty years his <b>repertoire</b> grew to include such classics as From the Earth to the Moon, A Journey to the Center of the Earth, Around the World in Eighty Days, and 20,000 Leagues Under the Sea. With careful research into scientific advances of his day, he predicted submarines, automobiles, airships, space travel, and supersonic flight. He crafted adventures around these then-fanciful inventions, and developed characters to operate them in stories that never feel <b>illusory</b>.</p>
+    <p>The genius of Verne was his <b>penchant</b> for basing fantasy in fact, so that it seemed absolutely plausible. He <b>engendered</b> wonder and <b>imbued</b> ambitions in future scientists, inventors, explorers, and builders. Under his <b>tutelage</b>, the future creators of the modern world learned by being entertained. He received <b>accolades</b> from the highest offices. Verne&rsquo;s works were crowned by the French Academy, which appreciated both their narrative charm and their scientific and educational value. He had the distinction of being the last man to be decorated with the Legion of Honor under the Empire of Napoleon III. Pope Leo XIII blessed his books.</p>
+    <p>When the first electric-powered submarine was built in 1886, it was named Nautilus after the vessel in his 20,000 Leagues Under the Sea. The first nuclear-powered submarine, launched in 1955, was also named Nautilus. He envisioned space travel made possible by a giant cannon that could shoot travelers into orbit, even though it would be decades before scientists believed that humans could survive the force of such a blast.</p>
+    <p>But his creativity was more than just science. When he was a boy, he tried to run away on a ship bound for the West Indies as a cabin boy, but his father found him and brought him home. Travel to exotic places was a theme in many of his stories, and he took his readers around the earth, inside the earth, and away from the earth.</p>
+    <p>Although he spent most of his life in awe of the possibilities of science, toward the end of his life Verne realized modern technology could be dangerous if people used it unwisely. In 1889 he wrote The Diary of an American Journalist in the Year 2890. It is a <b>cautionary</b> tale about New York in the future when the press is powerful.</p>
+    <p>Over his career, Verne completed a <b>plethora</b> of publications, including some sixty-five novels, twenty short stories and essays, thirty plays, some geographical works, and opera librettos as well. At the time of his death in 1905, he was about a dozen books ahead of his contract. He was a <b>luminary</b> not only among his fellow writers, but also to those who would make his fantasies into realities.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M1";
+const LESSON_NUM = 101;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Midterm Test 1";
+const QUESTIONS = [{"q": "As used in paragraph three, <b>repertoire</b> most closely means", "o": ["range.", "collection.", "duration.", "variety."], "a": 1}, {"q": "Like Jules Verne, a person whose work is <b>visionary</b> is", "o": ["intelligent.", "futuristic.", "historical.", "amusing."], "a": 1}, {"q": "As used in paragraph three, which of the following is a SYNONYM for <b>illusory</b>?", "o": ["astonishing", "confusing", "unreal", "authentic"], "a": 2}, {"q": "Which of the following are most likely to be described as <b>annals</b>?", "o": ["yearbooks", "letters", "libraries", "registers"], "a": 0}, {"q": "A <b>plethora</b>, as used in paragraph eight, is most likely to refer to", "o": ["a few.", "a group of ten.", "one.", "dozens."], "a": 3}, {"q": "A <b>cautionary</b> tale is most likely", "o": ["a warning.", "an instruction.", "an opinion.", "a condemnation."], "a": 0}, {"q": "Which is most likely to be considered an <b>accolade</b>?", "o": ["reward", "comment", "publicity", "award"], "a": 3}, {"q": "<b>Engendered</b> most closely means", "o": ["developed.", "imagined.", "produced.", "determined."], "a": 2}, {"q": "Who is most likely to provide <b>tutelage</b>, as used in the fourth paragraph?", "o": ["librarian", "editor", "newscaster", "teacher"], "a": 3}, {"q": "As used in paragraph four, <b>penchant</b> means", "o": ["attraction.", "incentive.", "need.", "refusal."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

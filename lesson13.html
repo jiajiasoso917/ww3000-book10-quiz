@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 13 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 13 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L13 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L13";
+const LESSON_NUM = 13;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Woodworking classes were an adjunct to the mill's main business of selling lumber.", "o": ["distraction", "intrusion", "addition", "compliment"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The carnage on U.S. Civil War battlefields claimed nearly an entire generation of American soldiers.", "o": ["destruction", "fighting", "sacrifices", "memorials"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Home gardeners are in a constant struggle to eradicate weeds from their lawns.", "o": ["remove", "relocate", "suppress", "clone"], "a": 0}, {"q": "Find a SYNONYM for each bold word. John Brown's insurrection began and ended with the raid on the armory at Harper's Ferry.", "o": ["crusade", "campaign", "demonstration", "revolt"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Edgar Allan Poe is singular among American writers.", "o": ["famous", "popular", "exceptional", "mediocre"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Her smile belied the ill will in her words.", "o": ["supported", "hid", "revealed", "contradicted"], "a": 2}, {"q": "Find an ANTONYM for each bold word. My neighborhood's diversity is evinced by the large number of nearby restaurants with food from different countries.", "o": ["uniformity", "variety", "population", "ethnicity"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Bob was a notorious troublemaker who would foment a lunchtime food fight whenever he felt the conditions were ripe.", "o": ["rouse", "instigate", "suppress", "start"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Some students feel that it is wise to take mandatory courses as soon as possible, while others are in no hurry to complete them.", "o": ["elective", "required", "elementary", "necessary"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The swaying of the hammock and the crash of the surf had a somnolent effect on Yolanda.", "o": ["peaceful", "distracting", "soothing", "stimulating"], "a": 3}, {"q": "A dilemma is what sort of problem?", "o": ["an unusual one", "a simple one", "a difficult one", "a routine one"], "a": 2}, {"q": "To flout convention involves all of the following except which?", "o": ["reverence", "ignoring", "scorn", "disrespect"], "a": 0}, {"q": "A pretext does what to true motives?", "o": ["supports them", "disguises them", "justifies them", "confuses them"], "a": 1}, {"q": "Which of the following refers to the singular?", "o": ["me", "us", "they", "them"], "a": 0}, {"q": "Which of the following is least likely to describe something that is stalwart?", "o": ["flimsy", "strong", "tall", "sturdy"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

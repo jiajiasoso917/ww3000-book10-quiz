@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 3 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 3 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L3 &nbsp;·&nbsp; Questions: 16 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L3";
+const LESSON_NUM = 3;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Jon's discrimination was evident in every detail of his home's decor.", "o": ["hobby", "prejudice", "wealth", "taste"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The virus's attack is indiscriminate, affecting all types of people.", "o": ["precise", "dangerous", "widespread", "random"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Mr. Browning was infamous for his essay tests.", "o": ["notorious", "feared", "hated", "recognized"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The malign messages he sent removed any doubt regarding Gwen's feelings about not being invited to Emma's party.", "o": ["apologetic", "pitiful", "evil", "straightforward"], "a": 2}, {"q": "Find a SYNONYM for each bold word. After some minor reparations, a new family will be able to enjoy the old house.", "o": ["payments", "repairs", "decorations", "adjustments"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Detailed hiring guidelines exist to prevent even accidental discrimination.", "o": ["obstacles", "competition", "objectivity", "separation"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Marc took courses by mail during his incarceration so that the time would not have been completely wasted.", "o": ["imprisonment", "confinement", "illness", "freedom"], "a": 3}, {"q": "Find an ANTONYM for each bold word. If he felt that taking his little sister to the movie with his friends was an indignity, Dan never showed it.", "o": ["honor", "humiliation", "offense", "insult"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The United States entered World War II after the infamous attack on Pearl Harbor.", "o": ["unexpected", "celebrated", "unprovoked", "vicious"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The jury decided that Justin could not have been the robbery's perpetrator.", "o": ["mastermind", "victim", "thief", "witness"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The museum's collection includes a smattering of works from Picasso's long career.", "o": ["handful", "couple", "collection", "sprinkling"], "a": 2}, {"q": "Which of the following is least likely to be used as a basis to discriminate against someone?", "o": ["merit", "race", "age", "gender"], "a": 0}, {"q": "Which of the following is most likely to bring a person infamy?", "o": ["cruelty", "kindness", "height", "blandness"], "a": 0}, {"q": "The person who perpetrates a crime is the one who", "o": ["discovers it.", "suffers from it.", "commits it.", "solves it."], "a": 2}, {"q": "One country may expect reparations from another after", "o": ["an earthquake.", "an invasion.", "a visit.", "a discovery."], "a": 1}, {"q": "A smattering of French is probably enough to do what in France?", "o": ["publish", "work", "live", "travel"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

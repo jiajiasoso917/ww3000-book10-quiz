@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 18 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 18 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L18 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L18";
+const LESSON_NUM = 18;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The assemblage at World Youth Day included students from the six inhabited continents.", "o": ["participants", "delegates", "ambassadors", "gathering"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Kamilla and Ronnie enjoyed caviling about obscure points of civil law.", "o": ["quibbling", "joking", "screaming", "betting"], "a": 0}, {"q": "Find a SYNONYM for each bold word. There are only five extant copies of the Gutenberg Bible in the U.S.", "o": ["partial", "existing", "remnant", "priceless"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Michael Jordan is considered basketball's nonpareil icon.", "o": ["modern", "timeless", "unequaled", "purest"], "a": 2}, {"q": "Find a SYNONYM for each bold word. After decades under Mabel's care, the bedroom furniture had developed an enviable patina.", "o": ["finish", "value", "distress", "age"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Government is not a single entity, but an assemblage of many organizations.", "o": ["system", "separation", "series", "bureaucracy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Maid Marian felt safe in Sherwood Forest when she was traveling under the auspices of the king.", "o": ["protection", "support", "patronage", "opposition"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Shannon was happy to do her holiday shopping with Heather, the nonpareil of gift-givers.", "o": ["champion", "expert", "worst", "norm"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The campers' rapt expressions showed their feelings about the campfire ghost stories.", "o": ["displeased", "engrossed", "bored", "hesitant"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Hank tried to resuscitate interest in his fledgling market research company by sending a free report to industry press outlets.", "o": ["renew", "generate", "destroy", "increase"], "a": 2}, {"q": "Acoustic relates most to which of the following?", "o": ["hearing", "sight", "smell", "taste"], "a": 0}, {"q": "Which of the following is an august person least likely to inspire?", "o": ["respect", "admiration", "awe", "disapproval"], "a": 3}, {"q": "A cavil is what sort of concern?", "o": ["health", "legal", "major", "minor"], "a": 3}, {"q": "When copper develops a patina, what color does it turn?", "o": ["black", "gold", "green", "gray"], "a": 2}, {"q": "What does a rapt expression display?", "o": ["fear", "pleasure", "anguish", "surprise"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

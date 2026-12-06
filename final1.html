@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Final Test 1 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Final Test 1 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Nature&rsquo;s Fury</h2>
+    <p>In the summer of 79 CE, a <b>cataclysmic</b> eruption of the volcano Mt. Vesuvius, probably the deadliest eruption ever, destroyed the five-hundred-year-old city of Pompeii, in southern Italy. It was a resort town where wealthy Romans were able to relax and enjoy the beautiful landscape near the Amalfi coast. It is now a snapshot, frozen in time, of life at the height of the Roman Empire.</p>
+    <p>History had forgotten Pompeii altogether until it was rediscovered in 1748. The excavation began immediately and continues to this day. About two hundred skeletons of those who died that day have been discovered, <b>interred</b> where they fell, their forms preserved in ash. The agonized faces of those unfortunate people have been recovered by making plaster casts of the hollows left in the hardened ash after their bodies decomposed; in this way, the dead can tell their story to <b>posterity</b>. As the perfectly preserved city, its artifacts, and the forms of its inhabitants were unearthed, the story of life in the ancient Italian resort town <b>materialized</b>. It was a <b>grandiose</b> city with luxurious homes that featured gardens, running water for private baths, and decorative mosaics and painted stucco. A <b>proliferation</b> of amenities has also been uncovered, including sidewalks, waterworks, a thriving woolen industry, bakeries, restaurants, and entertainment in the form of sports and theater.</p>
+    <p>The town was still rebuilding from a violent earthquake seventeen years earlier when it was destroyed as Vesuvius sprang to life. The volcano had given <b>acoustic</b> foreshadowings for days, but the veterans of life in the shadow of the volcano were unworried. There had been time to escape, but the residents were not <b>cognizant</b> of the danger so they did not heed the warnings. They never dreamed the volcano could erupt with such <b>enormity</b>. In less than two days, the town was buried more than twenty feet deep in rock and ash. Pompeii was not the only victim of Vesuvius&rsquo;s power. The villas at Stabiae and the nearby town of Herculaneum were also wiped out.</p>
+    <p>An eyewitness account of the catastrophe was provided by Pliny the Younger, who was visiting his uncle, Pliny the Elder, at the time. He watched the horror from across the Bay of Naples and wrote of it in letters to a friend. Those letters paint a clear picture of what <b>transpired</b>. He described what is now called a &ldquo;Plinian&rdquo; event, when an explosive eruption shoots volcanic material high into the air and blankets a large area with ash. Pliny the Younger also described how his uncle, commander of the Roman fleet at Misenum, died leading a rescue mission over the bay.</p>
+    <p>Archaeological evidence shows that Pompeii&rsquo;s residents thought the initial shower of ash was the end of Vesuvius&rsquo;s <b>aberration</b>. They returned to their homes before the first of three deadly, lightning-fast avalanches of boiling mud, gas, and debris started. Moving at a rate of about one mile per minute, the flows <b>beset</b> Pompeii and suffocated anyone unfortunate enough to be in their path. In less than a day, Vesuvius had claimed some sixteen thousand lives.</p>
+    <p>It was not the first time the mountain exploded. Nor was it the last. There is evidence of eruptions as long ago as the sixth century BCE and as recently as 1944, with experts expecting another any time now. Despite history&rsquo;s lesson, about six hundred thousand people live in the eighteen towns closest to the volcano. This fact, along with the likelihood of another devastating eruption in the near future, makes Mt. Vesuvius the most dangerous volcano in the world.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F1";
+const LESSON_NUM = 111;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 1";
+const QUESTIONS = [{"q": "Which of the following is most likely to be described as <b>cataclysmic</b>?", "o": ["a race car", "an airplane", "a storm", "an earthquake"], "a": 3}, {"q": "As used in the second paragraph, <b>interred</b> most closely means", "o": ["buried.", "coiled.", "hidden.", "damaged."], "a": 0}, {"q": "As used in paragraph two, <b>materialized</b> means", "o": ["vanished.", "moved.", "appeared.", "expanded."], "a": 2}, {"q": "A person who is <b>grandiose</b> is most likely to be", "o": ["extravagant.", "modest.", "beautiful.", "funny."], "a": 0}, {"q": "<b>Proliferation</b>, as used in paragraph two, most closely means", "o": ["variety.", "shortage.", "abundance.", "group."], "a": 2}, {"q": "Which of the following is least related to the word <b>enormity</b>, as used in paragraph three?", "o": ["severity", "rage", "strength", "insignificance"], "a": 3}, {"q": "The word <b>aberration</b> refers to things that are", "o": ["unusual.", "scary.", "timely.", "common."], "a": 0}, {"q": "Which of the following is a SYNONYM for <b>beset</b>?", "o": ["bewilder", "attack", "worry", "interest"], "a": 1}, {"q": "As used in the passage, <b>posterity</b> refers mainly to", "o": ["the past.", "the future.", "the present.", "history."], "a": 1}, {"q": "All of the following are SYNONYMS for <b>transpired</b> (as used in the fourth paragraph) EXCEPT", "o": ["occurred.", "existed.", "happened.", "took place."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

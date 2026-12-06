@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 6 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 6 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L6 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L6";
+const LESSON_NUM = 6;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The manager tried not to berate new employees for careless mistakes, as long as they kept trying to learn the process.", "o": ["demerit", "humiliate", "punish", "scold"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Anne tried to circumvent her high school's foreign language requirement by showing that she had spent summers in El Salvador her entire life.", "o": ["deceive", "avoid", "meet", "fulfill"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The idea that you could reach the East by sailing west was considered heresy by many in the fifteenth century.", "o": ["unacceptable", "likely", "plausible", "impossible"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Many holidays that began in church have taken on profane traditions over time..", "o": ["dignified", "festive", "respectful", "worldly"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Hourly workers are recompensed at a higher rate if they work more than 40 hours in a single week.", "o": ["paid", "charged", "recognized", "indulged"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The candidates both promised to ameliorate congestion in rush-hour traffic if elected.", "o": ["worsen", "improve", "study", "ignore"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Dr. Perera condoned dessert for her patients only on days when they had gotten ample exercise.", "o": ["accepted", "rejected", "approved", "questioned"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Melinda took handfuls of vitamins every day, hoping to prevent infirmity in her later years.", "o": ["soundness", "weakness", "illness", "pity"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The preservation society built a fence around the battlefield to discourage those who might want to profane the site.", "o": ["visit", "respect", "avoid", "enjoy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Even though he doubted she would accept it, Ari wanted to recompense Teresa for taking care of his dogs while he was away.", "o": ["pay", "bill", "thank", "owe"], "a": 1}, {"q": "Which of the following is least likely to describe a baleful letter?", "o": ["evil", "favorable", "hateful", "long-winded"], "a": 1}, {"q": "Which of the following is most likely to be described as diminutive?", "o": ["a doll", "a football", "a book", "a sofa"], "a": 0}, {"q": "Which of the following is least likely to be a reaction to a heretical viewpoint?", "o": ["anger", "shock", "agreement", "amusement"], "a": 2}, {"q": "Which of the following is most related to servitude?", "o": ["choice", "leisure", "labor", "freedom"], "a": 2}, {"q": "Euphemisms are used to describe things that can be considered", "o": ["offensive.", "serious.", "frivolous.", "unclear."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

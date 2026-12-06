@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 10 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 10 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L10 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L10";
+const LESSON_NUM = 10;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Jeremy had no problem finding former clients willing to attest to his skill as a landscaper.", "o": ["condescend", "rise", "swear", "compete"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The home economics class concocted special cupcakes just for the Halloween dance.", "o": ["prepared", "ordered", "bought", "poured"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Maple syrup is a derivative of the sap of the maple tree.", "o": ["product", "industry", "ingredient", "nutrient"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Her bright smile and relaxed manner differentiated Jennifer from the other candidates addressing the student body at the assembly.", "o": ["drew", "distanced", "distinguished", "roused"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The breeze from the open windows quickly dissipated the smoke from the oven fire.", "o": ["concentrated", "broke up", "reduced", "removed"], "a": 1}, {"q": "Find an ANTONYM for each bold word. It is axiomatic that tomorrow is another day.", "o": ["obvious", "debatable", "unfortunate", "uplifting"], "a": 1}, {"q": "Find an ANTONYM for each bold word. No amount of disparaging remarks about her team could make Mandy abandon them even though they were losing.", "o": ["complimentary", "negative", "optimistic", "disrespectful"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The committee must wade through the plethora of suggestions for how to spend the money collected at the fundraiser.", "o": ["multitude", "shortage", "abundance", "collection"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The dog secreted his treasured bones in holes all over the backyard.", "o": ["hid", "found", "displayed", "shared"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The vagaries of October weather in New England can make it difficult to dress appropriately from one day to the next.", "o": ["predictability", "whims", "temperatures", "mysteries"], "a": 0}, {"q": "Which of the following is least related to an axiom?", "o": ["truth", "principle", "question", "saying"], "a": 2}, {"q": "Which of the following is most likely to be described as a concoction?", "o": ["milk", "juice", "water", "a smoothie"], "a": 3}, {"q": "To dissipate a sum of money is to", "o": ["invest it wisely.", "spend it foolishly.", "guard it jealously.", "save it purposefully."], "a": 1}, {"q": "To refurbish something is to make it", "o": ["a standard.", "like new.", "unique.", "functional."], "a": 1}, {"q": "A volatile substance does what quickly?", "o": ["burns", "freezes", "condenses", "evaporates"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

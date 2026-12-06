@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 17 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 17 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L17 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L17";
+const LESSON_NUM = 17;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The buzz around town augurs the success of the new vegetarian restaurant.", "o": ["surrounds", "doubts", "guarantees", "predicts"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Alanna allocated the hours right after school for homework.", "o": ["assigned", "intended", "removed", "wanted"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Engineering, though hardly the bastion it once was, is still predominantly populated by men.", "o": ["island", "stronghold", "arena", "vehicle"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Marianne importuned Susan to take over her babysitting job Friday night.", "o": ["nominated", "begged", "suggested", "forbade"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The class spent days ruminating over the meaning of Toni Morrison's novel Sula.", "o": ["pondering", "debating", "arguing", "deliberating"], "a": 0}, {"q": "Find an ANTONYM for each bold word. When he looked at his aggregate clothing expenditures for the year, Charles had to admit that he had an obsession with fashion.", "o": ["biggest", "average", "partial", "total"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Though Yvette's files were in complete disarray, she seemed to know where everything was instantly.", "o": ["order", "confusion", "chaos", "categories"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The Real Estate Commission has no jurisdiction over lenders.", "o": ["reach", "control", "authority", "powerlessness"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Tanya found comfort in her ruminations about loss after her dog died.", "o": ["reflections", "thoughts", "actions", "ideas"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Martin showed great temerity when he corrected the professor's math in front of the class.", "o": ["boldness", "timidity", "stupidity", "impulsiveness"], "a": 1}, {"q": "To allocate resources means to distribute them according to what?", "o": ["a whim", "a lottery", "a plan", "a schedule"], "a": 2}, {"q": "Which of the following is most likely to be described as a bastion?", "o": ["a fortress", "a playground", "a jungle", "an igloo"], "a": 0}, {"q": "Which of the following descriptions of Geoff is probably not hyperbole?", "o": ["He's as strong as an ox.", "He's as stubborn as a mule.", "He's as poor as a church mouse.", "He's as smart as his brother."], "a": 3}, {"q": "Decorum refers to behavior that is which of the following?", "o": ["proper", "entertaining", "risky", "humble"], "a": 0}, {"q": "A halcyon environment is least likely to make you feel", "o": ["peaceful.", "lucky.", "anxious.", "bored."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

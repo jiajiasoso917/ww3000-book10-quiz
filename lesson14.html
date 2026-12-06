@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 14 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 14 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L14 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L14";
+const LESSON_NUM = 14;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Smiles of celestial pleasure danced across the children's lips as they tasted the pastries.", "o": ["quiet", "satisfied", "mundane", "divine"], "a": 3}, {"q": "Find a SYNONYM for each bold word. A galaxy of the state's most powerful business people turned out for the opening of the new arts complex.", "o": ["representation", "group", "cross-section", "handful"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Daniel decided to wait for the appropriate juncture to ask his mother if he could borrow the car on Saturday.", "o": ["moment", "location", "mood", "conversation"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Charybdis is a maelstrom in Homer's epic The Odyssey that threatens the hero on his journey home.", "o": ["wizard", "whirlpool", "dragon", "enchantress"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Ted Turner is a titan of mass media.", "o": ["genius", "pawn", "employee", "giant"], "a": 3}, {"q": "Find an ANTONYM for each bold word. To reach my house, turn right at the juncture of MLK and Congress, then continue three more blocks.", "o": ["intersection", "corner", "separation", "joining"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Community newspapers in languages other than English have proliferated in the U.S. in recent years.", "o": ["decreased", "multiplied", "appeared", "grown"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Warm, damp environments provide optimum conditions for mold to grow.", "o": ["ideal", "impossible", "unlikely", "possible"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The legislature pilloried their fellow representative for claiming to work for the people, and then not participating in an important vote because he was on vacation.", "o": ["praised", "lampooned", "admonished", "admired"], "a": 0}, {"q": "Find an ANTONYM for each bold word. You can see the resemblance if you juxtapose the photos of my mother and my niece.", "o": ["separate", "overlap", "compare", "inspect"], "a": 0}, {"q": "An aberration in a lens refers to its inability to do what?", "o": ["magnify", "reflect", "refract", "focus"], "a": 3}, {"q": "Which of the following are not likely to be found in a galaxy?", "o": ["stars", "moons", "planets", "universes"], "a": 3}, {"q": "A juxtaposition involves things arranged how?", "o": ["in a pile", "side-by-side", "chronologically", "alphabetically"], "a": 1}, {"q": "A proliferation describes something that has done all of the following except what?", "o": ["reduced", "grown", "expanded", "multiplied"], "a": 0}, {"q": "Which of the following is least likely to be described as titanic?", "o": ["a panda", "a gnat", "a whale", "an elephant"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

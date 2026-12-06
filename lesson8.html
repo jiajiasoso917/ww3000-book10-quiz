@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 8 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 8 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L8 &nbsp;·&nbsp; Questions: 16 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L8";
+const LESSON_NUM = 8;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Though he tried to act gruff, Uncle Jesse found himself beset by adoring children the entire weekend of the family reunion.", "o": ["feared", "surrounded", "avoided", "chosen"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Daria vowed to implement an organizational strategy just as soon as she found her assignment book.", "o": ["execute", "deny", "research", "consider"], "a": 0}, {"q": "Find a SYNONYM for each bold word. When a publisher did not materialize, Sean decided to print and sell his poetry on his own.", "o": ["appear", "arrive", "exist", "agree"], "a": 0}, {"q": "Find a SYNONYM for each bold word. It took Albert nearly an hour to muster the nerve to invite Nicole to the prom.", "o": ["overcome", "settle", "summon", "quiet"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Dylan loved to hear his mother's reminiscences about her childhood in Abu Dhabi.", "o": ["descriptions", "recollections", "nightmares", "jokes"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Ever since losing her job last year, Rita has been beset by financial worries.", "o": ["troubled", "distracted", "uplifted", "bothered"], "a": 2}, {"q": "Find an ANTONYM for each bold word. When vandals defaced the murals at the playground, the neighborhood was galvanized to form a watch group.", "o": ["inhibited", "motivated", "tempted", "afraid"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The Amazing Aldo delighted the crowd by seeming to make coins materialize from his pockets.", "o": ["vanish", "multiply", "fall", "burst"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Jack's relatives noticed that his gestures and expressions were reminiscent of his grandfather's, though the two had never met.", "o": ["echoes", "reminders", "imitations", "opposite"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Dr. Martin Luther King Jr. was a visionary who dreamed of racial equality.", "o": ["optimist", "pessimist", "leader", "speaker"], "a": 1}, {"q": "Which of the following is most likely to be considered an implement for writing a letter?", "o": ["a stamp", "an envelope", "a pen", "an address"], "a": 2}, {"q": "The magnitude of Grant's drive to win the writing competition surprised even him. Which of the following is least related to magnitude?", "o": ["scale", "degree", "absence", "hugeness"], "a": 2}, {"q": "Which of the following is most related to a muster?", "o": ["flavor", "single", "appointment", "gathering"], "a": 3}, {"q": "To reminisce has to do with", "o": ["memory.", "vision.", "dreams.", "ego."], "a": 0}, {"q": "Where is the vanguard of a movement?", "o": ["on the fringe", "at the front", "in the middle", "trailing behind"], "a": 1}, {"q": "Which of the following can best be described as a visionary goal?", "o": ["developing cars that do not require fossil fuels", "making your bed every day", "earning all A's this semester", "visiting all major-league baseball parks"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

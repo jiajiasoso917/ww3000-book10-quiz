@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 9 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 9 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L9 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L9";
+const LESSON_NUM = 9;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. It was silly to expect a gossamer apron to protect Allison's clothing.", "o": ["short", "sheer", "solid", "satin"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Brad did not want to be reminded of his ignominious behavior during the graduation ceremony.", "o": ["shameful", "comical", "entertaining", "ordinary"], "a": 0}, {"q": "Find a SYNONYM for each bold word. After she became a software magnate, Brett often contributed funds and resources to keeping her old neighborhood vibrant.", "o": ["agent", "buyer", "industrialist", "spokesperson"], "a": 2}, {"q": "Find a SYNONYM for each bold word. As much as he hoped for the team's victory, Principal Weintraub girded himself for pandemonium if they won.", "o": ["altercations", "excitement", "cheers", "chaos"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Some physiologists believe that the appendix is a vestige of an organ once used in digesting theless-refined food of our ancestors.", "o": ["device", "nuisance", "element", "remnant"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The only constraint on the homecoming committee's decorative vision was the budget.", "o": ["weight", "limit", "control", "freedom"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Ms. Patel reminded the students to handle the costume's gossamer fabric gently.", "o": ["delicate", "sturdy", "decorative", "inexpensive"], "a": 1}, {"q": "Find an ANTONYM for each bold word. To commit genocide is to attempt to liquidate an entire group of people.", "o": ["destroy", "relocate", "create", "disperse"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Samantha cleans her room every Saturday, because she finds the task too onerous if it goes for more than a week without her attention.", "o": ["difficult", "troublesome", "agreeable", "challenging"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The baby kept a tenacious grip on her father's fingers as she took her first steps.", "o": ["tight", "loose", "constant", "confident"], "a": 1}, {"q": "What is the main purpose of a cautionary tale?", "o": ["to entertain", "to warn", "to teach", "to inform"], "a": 1}, {"q": "Which of the following is most likely to be described as something one might incur?", "o": ["praise", "knowledge", "favors", "debt"], "a": 3}, {"q": "What is left after a business is liquidated?", "o": ["cash", "inventory", "nothing", "signage"], "a": 0}, {"q": "A misnomer most directly relates to which of", "o": ["the following?", "date", "place", "event"], "a": 0}, {"q": "Which of the following animals could be most closely associated with tenacity?", "o": ["dolphin", "mouse", "python", "hummingbird"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

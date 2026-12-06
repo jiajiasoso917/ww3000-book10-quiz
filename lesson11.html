@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 11 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 11 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L11 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L11";
+const LESSON_NUM = 11;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. It took Mississippi's Gulf Coast years to recover from the cataclysm of Hurricane Camille.", "o": ["rebuilding", "catastrophe", "floods", "terror"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Brooke loves it when her father takes her out for gourmet meals on special occasions.", "o": ["high-quality", "home-cooked", "unhealthy", "picnic"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Jonah thought speaking in a grandiloquent style made him sound smarter, but it actually just annoyed his listeners.", "o": ["scientific", "literary", "pompous", "verbose"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Seed companies jealously guard the genetic secrets of the hybrid plants they produce.", "o": ["cousin", "crossbreed", "likeness", "species"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Hucksters used to sell snake oil as a panacea in traveling medicine shows.", "o": ["cure-all", "antibiotic", "tonic", "therapy"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The city that burgeoned during the tech boom has now returned to a quieter pace of life.", "o": ["flourished", "expanded", "deteriorated", "lingered"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Matt enjoyed the grandiloquence of Hamlet's soliloquy.", "o": ["plainness", "loftiness", "determination", "desperation"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Kristin performed manifold duties as the store manager.", "o": ["unique", "various", "difficult", "risky"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Though she had the support of the area's elite, what the councilor really wanted was the trust of the city's plebeian families.", "o": ["ordinary", "backward", "common", "refined"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The scourge of domestic violence affects all kinds of families.", "o": ["evil", "benefit", "creation", "rarity"], "a": 1}, {"q": "Which of the following is least likely to be described as cataclysmic?", "o": ["an earthquake", "a flood", "a volcano", "frost"], "a": 3}, {"q": "A person described as a gourmet is interested in what?", "o": ["food", "clothing", "movies", "travel"], "a": 0}, {"q": "When is a negotiation likely to end in stalemate? when neither side cares very much", "o": ["when one side cares much more than the", "other", "when both sides are equally strong", "when one side gives in"], "a": 2}, {"q": "Which of the following types of region is most likely to have a temperate climate?", "o": ["desert", "tundra", "jungle", "grassland"], "a": 3}, {"q": "Something that is palatable is most closely related to what sense?", "o": ["taste", "touch", "smell", "sight"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

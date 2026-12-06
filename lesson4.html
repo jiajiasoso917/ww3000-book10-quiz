@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 4 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 4 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L4 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L4";
+const LESSON_NUM = 4;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Kevin was surprised by the mayor's accolade which was something he never expected for just doing what he thought was right.", "o": ["thanks", "respect", "anger", "award"], "a": 3}, {"q": "Find a SYNONYM for each bold word. After last year's outbursts, security at the championship match was heightened to prevent altercations among the rivals' fans.", "o": ["disputes.", "teasing", "boasting", "violence"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Only a reporter as assiduous as Lisa could have gotten the story.", "o": ["persistent", "lucky", "pretty", "connected"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The real estate developer endowed her alma mater with the funds for a new science lab.", "o": ["manipulated", "provided", "threatened", "billed"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Maya felt that gossiping behind people's backs was a perversity she could not engage in.", "o": ["hobby", "practice", "wrong", "morality"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Store employees were unprepared for the display of adulation from the hundreds of fans who attended the author's book signing event.", "o": ["hatred", "mania", "admiration", "disinterest"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Ever since his fall, Robert has been chary about walking on icy sidewalks.", "o": ["hesitant", "careful", "reckless", "clumsy"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Nathan's friends think he is perverse because he is uninterested in getting a job and moving out of his mother's house.", "o": ["reasonable", "lazy", "immature", "smart"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Carla was adamant in her belief that television was for the small-minded.", "o": ["firm", "aggressive", "yielding", "humorous"], "a": 2}, {"q": "Find an ANTONYM for each bold word. To see it now, it is hard to believe that the warehouse district used to be a decrepit row of empty buildings.", "o": ["brand-new", "worn out", "sagging", "colorful"], "a": 0}, {"q": "How are annals most likely to be arranged?", "o": ["geographically", "yearly", "alphabetically.", "categorically"], "a": 1}, {"q": "Which of the following best describes ephemeral?", "o": ["brief", "eerie", "eternal", "flimsy"], "a": 0}, {"q": "Which of the following is least related to a pantheon?", "o": ["achievement", "respect", "greatness", "infamy"], "a": 3}, {"q": "Which of the following is most closely related to tutelage?", "o": ["instruction", "danger", "responsibility", "bravery"], "a": 0}, {"q": "Through which of the following methods is Jared least likely to ingratiate himself with Linda?", "o": ["giving her a gift", "paying her a compliment", "forgetting her name", "talking to her friends"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

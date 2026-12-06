@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Final Test 3 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Final Test 3 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F3 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Liberty Enlightening the World</h2>
+    <p>The Statue of Liberty has welcomed travelers to New York Harbor since 1886. Reaching more than three hundred feet above the water atop her pedestal, she makes an impressive sight for any visitor. For the millions who sailed into the harbor to make a new life, Lady Liberty was the first glimpse of the New World, and the effect was <b>mesmerizing</b>. To people fleeing political oppression and economic hardship, the giant statue with her torch held high was a <b>harbinger</b> of freedom and prosperity. She holds in her left hand a tablet inscribed with the date July 4, 1776. With her placid <b>countenance</b> gazing outward and the broken chains of tyranny at her feet, she embodies the <b>inalienable</b> rights described in the Declaration of Independence: life, liberty, and the pursuit of happiness.</p>
+    <p>&ldquo;Liberty Enlightening the World,&rdquo; the statue&rsquo;s formal name, was a gift to the United States from France to commemorate the United States&rsquo; <b>centennial</b>, even though construction delays kept the statue from being completed on time. French sculptor Frederic-Auguste Bartholdi was the statue&rsquo;s designer and champion. He thought it especially timely to mark the occasion and honor the two countries&rsquo; friendship at a time when France was struggling to establish its own republic. Bartholdi traveled to the U.S. with a sketch, a model, and a mission to get the monument built. Ultimately, France and the U.S. decided to share the cost, with France paying for the statue and the U.S. paying for the pedestal upon which it stands. Massive fund-raising projects were <b>implemented</b> on both sides of the Atlantic to make Bartholdi&rsquo;s vision a reality. Even schoolchildren contributed their pennies.</p>
+    <p>Bartholdi had been impressed by the aura of majesty in the <b>titanic</b> monuments of Egypt. &ldquo;Their kindly and impassive glance seems to ignore the present and to be fixed upon an unlimited future,&rdquo; he noted. The problem of how to create a structure so large, yet still light enough to be shipped across an ocean, was solved when the artist decided on a technique called repouss&eacute;. This technique involved copper sheets hammered into molds. The molded outer skin was fastened to a metal skeleton designed by French engineer Alexandre-Gustave Eiffel, who would be known to future generations for his famous tower in Paris. The statue arrived in New York in 1885, well behind schedule, in 214 wooden packing crates.</p>
+    <p>She was fully assembled and unveiled on October 28, 1886. The day was a public holiday, and there was a huge celebration in honor of the event. From then until 1902, the statue served as a functional <b>luminary</b> whose beacon shining from the torch could be seen for 24 miles. In 1901, the torch was redesigned in glass to provide even more light. By the time her lighthouse duties were behind her, the statue&rsquo;s copper skin had developed the <b>patina</b> that gives it the green color we recognize today. President Calvin Coolidge declared the Statue of Liberty to be a national monument in 1924.</p>
+    <p>In time for her own <b>centennial</b> in 1986, a multimillion-dollar project to <b>refurbish</b> the monument was launched. Time had corroded the 1,600 wrought iron bands that <b>girded</b> the skeleton and anchored the skin, so they were replaced by stainless steel. The torch was also restored to Bartholdi&rsquo;s original design, and an elevator was installed. Stronger than ever before, Lady Liberty remains poised at the gateway to the New World. She is ready to enlighten the world for centuries to come.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F3";
+const LESSON_NUM = 113;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 3";
+const QUESTIONS = [{"q": "A SYNONYM for <b>mesmerizing</b> is", "o": ["boring.", "interesting.", "fascinating.", "obvious."], "a": 2}, {"q": "As used in the fourth paragraph, <b>patina</b> means", "o": ["size.", "blemish.", "film.", "disease."], "a": 2}, {"q": "A <b>harbinger</b> is something that", "o": ["warns.", "represents.", "reports.", "foretells."], "a": 3}, {"q": "Which of the following would not be described as a <b>luminary</b>?", "o": ["a cave", "the sun", "a lighthouse", "a flashlight"], "a": 0}, {"q": "As used in paragraph one, <b>inalienable</b> describes things that are", "o": ["temporary.", "permanent.", "transferable.", "negotiable."], "a": 1}, {"q": "As used in paragraph two, <b>centennial</b> most refers to", "o": ["an independence.", "a liberation.", "a freedom.", "an anniversary."], "a": 3}, {"q": "As used in paragraph two, <b>implemented</b> means", "o": ["planned.", "abandoned.", "accomplished.", "carried out."], "a": 3}, {"q": "Of the following articles of clothing, which one is most likely to <b>gird</b>, as the word is used in the passage?", "o": ["a belt", "a sweater", "socks", "pants"], "a": 0}, {"q": "As used in the third paragraph, <b>aura</b> refers to all of the following except", "o": ["feeling.", "smell.", "sensation.", "image."], "a": 1}, {"q": "As used in paragraph three, <b>titanic</b> refers to", "o": ["size.", "style.", "shape.", "weight."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

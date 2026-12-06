@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 15 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 15 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L15 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L15";
+const LESSON_NUM = 15;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Sharonda abominated the ills of society, so she found it uplifting to work actively to resolve them.", "o": ["complained about", "disliked", "hated", "ignored"], "a": 2}, {"q": "Find a SYNONYM for each bold word. It transpired that the physics substitute was an imposter who knew nothing about the subject.", "o": ["happened", "changed", "persisted", "seemed"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Erica felt the day was off to an auspicious start when she awoke before the alarm and was early to work.", "o": ["ominous", "shaky", "promising", "unbelievable"], "a": 2}, {"q": "Find a SYNONYM for each bold word. A small band of defenders inside the Alamo were beleaguered by General Santa Ana's army for almost two weeks in 1836.", "o": ["beaten", "surrounded", "threatened", "admired"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Health care professionals inveigh against the disappearing physical education curriculum in public schools.", "o": ["protest", "vote", "advise", "warn"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Because of her abominable reputation as an impossible perfectionist, students did their best to avoid taking Dr. Villaume's composition class.", "o": ["lovable", "detestable", "loathsome", "undeserved"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Despite their rivalry during baseball season, no animosity remains between fans of the teams during the off-season.", "o": ["rancor", "hostility", "rivalry", "fondness"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Mutineers sabotaged navigational charts so the captain would not be able to use them.", "o": ["repaired", "damaged", "destroyed", "highlighted"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The sadistic drill sergeant thought it toughened the troops to restrict their access to water while working out in the hot sun for hours.", "o": ["cruel", "compassionate", "dangerous", "thoughtful"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Mr. Voelkel suggested that I abridge my sixty-page report to a more readable length.", "o": ["pad", "annotate", "extend", "shorten"], "a": 2}, {"q": "Which of the following is most likely to beleaguer a blood drive?", "o": ["fear of needles", "plenty of beds", "trained nurses", "tempting snacks"], "a": 0}, {"q": "What does a confidante know?", "o": ["history", "trivia", "secrets", "passwords"], "a": 2}, {"q": "How would a film director probably feel about a scathing review?", "o": ["smug", "flattered", "hurt", "elated"], "a": 2}, {"q": "Which of the following is least related to something that has transpired?", "o": ["happened", "occurred", "past", "idea"], "a": 3}, {"q": "If you have to inure yourself to something, it is probably", "o": ["unpleasant.", "unusual.", "foreign.", "desirable."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

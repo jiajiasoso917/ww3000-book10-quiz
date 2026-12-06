@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 19 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 19 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L19 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L19";
+const LESSON_NUM = 19;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. \"I only regret that I have but one life to give for my country \" is a quote ascribed to Revolutionary War hero Nathan Hale.", "o": ["required", "known", "particular", "attributed"], "a": 3}, {"q": "Find a SYNONYM for each bold word. It is hard to stay angry at someone with as much ebullience as Carson.", "o": ["charm", "personality", "money", "enthusiasm"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Sailors believe that a red sky at night is a harbinger of clear sailing.", "o": ["herald", "fortune", "superstition", "myth"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The homogeneity of the batter shows that the fruit and nuts have been evenly distributed throughout it.", "o": ["unevenness", "combination", "uniformity", "selection"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The incumbent president is trying to get elected to another term.", "o": ["former", "current", "aspiring", "popular"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Never having visited the city before, Pam was amenable to suggestions about good restaurants for breakfast.", "o": ["hostile", "agreeable", "eager", "ambivalent"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Holly's ebullient personality can be tiresome sometimes.", "o": ["bubbly", "dark", "cheerful", "bright"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Though he wasn't helping the agenda progress, Barry's fatuous comments were at least helping to keep the mood light.", "o": ["weighty", "foolish", "unrelated", "confusing"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The student body is not very homogeneous, with nearly a third speaking a native language other than English.", "o": ["uniform", "similar", "interesting", "diverse"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Doug is fascinated by naming conventions in matriarchal societies.", "o": ["democratic", "male-dominated", "solitary", "female-governed"], "a": 1}, {"q": "Which of the following people is least likely to be described as charismatic?", "o": ["movie star", "politician", "talk show host", "inventor"], "a": 3}, {"q": "An entrepreneur does what for a business?", "o": ["audits it", "advises it", "assumes the risk", "lends it money"], "a": 2}, {"q": "Which of the following is least related to an incumbent?", "o": ["occupant", "position", "future", "office"], "a": 2}, {"q": "A matriarchy refers to a society headed by what?", "o": ["mothers", "females", "fathers", "males"], "a": 1}, {"q": "Which of the following best describes a prerogative?", "o": ["choice", "preference", "privilege", "alternative"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

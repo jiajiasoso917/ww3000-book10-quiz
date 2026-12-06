@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 10 - Lesson 20 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 10 &mdash; Lesson 20 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L20 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L20";
+const LESSON_NUM = 20;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Ben tried to bilk the cable company out of its fees by removing the filter from his line.", "o": ["cheat", "talk", "trick", "challenge"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The guide was conversant with local plants and could reassure Sara that the patch she fell into was not poison ivy.", "o": ["allergic", "unaccustomed", "familiar", "attached"], "a": 2}, {"q": "Find a SYNONYM for each bold word. It was fortuitous that Todd was home from school sick on the day that his father locked his keys in his car.", "o": ["unfortunate", "lucky", "coincidental", "awkward"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Rosario's allergies were severe, and even a minuscule piece of a peanut would cause a reaction.", "o": ["tiny", "reasonable", "standard", "large"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Jackson came to believe that there was some stigma attached to his hobby of collecting cockroaches.", "o": ["challenges", "status", "shame", "benefits"], "a": 2}, {"q": "Find an ANTONYM for each bold word. For the first time ever, the school year ended without the yearbook project's being consummated.", "o": ["started", "finished", "billed", "distributed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Diane's credulity made her a favorite target for Mel's practical jokes.", "o": ["sophistication", "gullibility", "innocence", "skepticism"], "a": 3}, {"q": "Find an ANTONYM for each bold word. After surviving on a raft for days with just water and bread, the castaways greeted the meal of steak, potatoes, and chocolate cake with euphoria.", "o": ["elation", "joy", "despair", "suspicion"], "a": 2}, {"q": "Find an ANTONYM for each bold word. She left me a message so incoherent that I almost didn't understand that she needed a ride from the airport.", "o": ["clear", "rambling", "long", "confusing"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Chad was in the habit of procrastinating on assignments when he felt panic about approaching deadlines.", "o": ["delaying", "starting", "working", "meditating"], "a": 1}, {"q": "Someone who is credulous is easily", "o": ["bored.", "frightened.", "convinced.", "bribed."], "a": 2}, {"q": "A hypothetical question is least likely to be which of the following?", "o": ["supposed", "imagined", "proven", "assumed"], "a": 2}, {"q": "Incoherence relates to things that are difficult to", "o": ["accept.", "prove.", "believe.", "understand."], "a": 3}, {"q": "When people exchange pleasantries, what do they trade?", "o": ["business cards", "small gifts", "casual remarks", "minor favors"], "a": 2}, {"q": "Which of the following is most related to stigmatizing something?", "o": ["a place of honor", "a bad name", "a scornful look", "a handout"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>
